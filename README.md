@@ -18,3 +18,43 @@ I'll use this profile to share projects, research, and write-ups as I develop th
 Yes. But I don't just prompt and trust the output. I verify findings, cross-check evidence, and treat AI the same way I'd treat any unverified source 
 
 AI speeds up research and tooling. The investigation, the judgment, and the accountability are still mine.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+## NoSkid Verification
+
+[![NoSkid Verification](https://noskid.today/badge/100x30/?repo=DuckSecurity/DuckSecurity)](https://noskid.today)
